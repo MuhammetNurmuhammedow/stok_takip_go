@@ -1,0 +1,16 @@
+{
+  "short_name": "Stok & POS",
+  "name": "Stok, POS ve Veresiye Yönetim Sistemi",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait"
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Stok, POS & Veresiye Yönetimi</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-title">
+      <span>🛒 Stok & POS</span>
+    </div>
+    <div class="header-actions">
+      <!-- Language Selector -->
+      <select id="lang-select" class="form-control" style="width: auto; padding: 4px 8px; font-size: 0.8rem;">
+        <option value="tr">TR 🇹🇷</option>
+        <option value="ru">RU 🇷🇺</option>
+        <option value="tk">TK 🇹🇲</option>
+      </select>
+
+      <!-- Theme Switcher -->
+      <button id="theme-toggle" class="btn btn-secondary btn-icon" title="Tema Değiştir" style="width: 32px; height: 32px;">
+        🌙
+      </button>
+
+      <!-- Logout -->
+      <button id="btn-logout" class="btn btn-secondary btn-icon" title="Çıkış Yap" style="width: 32px; height: 32px;">
+        🚪
+      </button>
+    </div>
+  </header>
+
+  <main class="main-content" id="app-main">
+    <div style="padding: 40px; text-align: center; color: var(--text-muted);">Uygulama yükleniyor...</div>
+  </main>
+
+  <nav id="bottom-nav" class="bottom-nav"></nav>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

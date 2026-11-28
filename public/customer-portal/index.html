@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Müşteri Veresiye Portalı</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-title">
+      <span>🛍️ Müşteri Portalı</span>
+    </div>
+    <div class="header-actions">
+      <span id="portal-username" style="font-weight:600; font-size:0.9rem;"></span>
+      <button id="btn-portal-logout" class="btn btn-secondary" style="padding:6px 12px; font-size:0.8rem;">Çıkış</button>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Balance Card -->
+    <div class="card" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color:#fff;">
+      <div style="font-size:0.9rem; opacity:0.9;">Mevcut Toplam Veresiye Borcunuz</div>
+      <div style="font-size:2rem; font-weight:800; margin-top:4px;" id="cust-balance">0.00 ₼</div>
+    </div>
+
+    <!-- Purchase History -->
+    <h3 style="margin-bottom:12px;">🛍️ Alışveriş Geçmişi</h3>
+    <div id="purchases-list"></div>
+
+    <!-- Payment History -->
+    <h3 style="margin-top:20px; margin-bottom:12px;">💳 Geçmiş Ödemeler</h3>
+    <div class="card" id="payments-list"></div>
+  </main>
+
+  <script type="module" src="/customer-portal/portal.js"></script>
+</body>
+</html>
